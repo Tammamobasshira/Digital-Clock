@@ -1,0 +1,26 @@
+body{
+    background: #212121;
+    color:white;
+}
+.bannar{
+    position: relative;
+    top: 200px;
+    left: 250px;
+    right: 250px;
+    bottom: 250px;
+    font-size: large;
+}
+div#clock{
+    height: 120px;
+    width: 550px;
+    border: 2px solid black;
+    position: relative;
+    top: 200px;
+    left: 250px;
+    right: 250px;
+    bottom: 250px;
+    background-color:green;
+    font-size: 100px;
+    padding: 40px;
+    color: red;
+}
